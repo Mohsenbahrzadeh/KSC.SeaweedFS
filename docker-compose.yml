@@ -1,0 +1,15 @@
+version: "3.8"
+services:
+  seaweed-master:
+    image: chrislusf/seaweedfs:latest
+    command: master -ip=seaweed-master -mdir=/data
+    ports:
+      - "9333:9333"
+
+  seaweed-volume:
+    image: chrislusf/seaweedfs:latest
+    command: volume -ip=seaweed-volume -mserver=seaweed-master:9333 -dir=/data -max=50
+    ports:
+      - "8080:8080"
+    depends_on:
+      - seaweed-master

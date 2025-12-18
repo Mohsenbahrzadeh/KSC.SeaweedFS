@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KSC.SeaweedFS.Api", "src\KSC.SeaweedFS\KSC.SeaweedFS.Api.csproj", "{3242E087-8C88-3404-14BC-1C05B9E0E6D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KSC.SeaweedFS.Core", "src\KSC.SeaweedFS.Core\KSC.SeaweedFS.Core.csproj", "{4537710A-1F3E-4619-8400-D8C0AB6DB6D3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KSC.SeaweedFS.Infrastructure", "src\KSC.SeaweedFS.Infrastructure\KSC.SeaweedFS.Infrastructure.csproj", "{26DAEC27-603A-4106-A6F9-1A85B48185D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3242E087-8C88-3404-14BC-1C05B9E0E6D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3242E087-8C88-3404-14BC-1C05B9E0E6D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3242E087-8C88-3404-14BC-1C05B9E0E6D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3242E087-8C88-3404-14BC-1C05B9E0E6D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4537710A-1F3E-4619-8400-D8C0AB6DB6D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4537710A-1F3E-4619-8400-D8C0AB6DB6D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4537710A-1F3E-4619-8400-D8C0AB6DB6D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4537710A-1F3E-4619-8400-D8C0AB6DB6D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26DAEC27-603A-4106-A6F9-1A85B48185D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26DAEC27-603A-4106-A6F9-1A85B48185D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26DAEC27-603A-4106-A6F9-1A85B48185D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26DAEC27-603A-4106-A6F9-1A85B48185D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3242E087-8C88-3404-14BC-1C05B9E0E6D7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{4537710A-1F3E-4619-8400-D8C0AB6DB6D3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{26DAEC27-603A-4106-A6F9-1A85B48185D3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DCA62E62-F3D8-473E-8374-F51F96EF18DE}
+	EndGlobalSection
+EndGlobal
